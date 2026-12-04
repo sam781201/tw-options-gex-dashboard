@@ -58,5 +58,15 @@
     "exact_match": false,
     "direction_hit": true,
     "model": "proxy-trend-v1"
+  },
+  {
+    "prediction_date": "20261201",
+    "outcome_date": "20261203",
+    "predicted": "強空",
+    "actual": "偏多",
+    "return": 0.011314,
+    "exact_match": false,
+    "direction_hit": false,
+    "model": "proxy-trend-v1"
   }
 ]
