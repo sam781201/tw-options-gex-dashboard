@@ -1,30 +1,30 @@
 {
-  "data_date": "20261218",
-  "data_retrieved_at": "2026-12-21T14:06:36.184841+08:00",
-  "model_updated_at": "2026-12-22T01:05:38.444429+08:00",
+  "data_date": "20261221",
+  "data_retrieved_at": "2026-12-22T14:57:28.012139+08:00",
+  "model_updated_at": "2026-12-22T14:57:28.105494+08:00",
   "proxy": {
-    "price": 38740.0,
+    "price": 39870.0,
     "source": "TXO 同到期買賣權結算價平價代理（未調整利率與股利）",
     "expiry": "202701",
     "pairs": 28
   },
-  "history_days": 37,
+  "history_days": 38,
   "latest_prediction": {
-    "date": "20261218",
+    "date": "20261221",
     "target": "下一個有資料的交易日",
-    "created_at": "2026-12-21T14:06:36.269647+08:00",
-    "regime": "強空",
+    "created_at": "2026-12-22T14:57:28.104954+08:00",
+    "regime": "強多",
     "ready": true,
     "model": "proxy-trend-v1",
-    "score": -0.019045,
+    "score": 0.012227,
     "neutral": 0.003,
     "strong": 0.012,
-    "reason": "平價代理價格 38,740.0；5 日變化 +0.28%；20 日變化 -5.19%；5 日均值 37,751.2、20 日均值 38,989.2。這是趨勢代理，並非真實台指報價。",
+    "reason": "平價代理價格 39,870.0；5 日變化 +2.34%；20 日變化 -0.45%；5 日均值 37,933.2、20 日均值 38,980.3。這是趨勢代理，並非真實台指報價。",
     "calibrated": false
   },
-  "evaluated_count": 16,
-  "exact_accuracy": 0.1875,
-  "direction_accuracy": 0.4375,
+  "evaluated_count": 17,
+  "exact_accuracy": 0.1765,
+  "direction_accuracy": 0.4118,
   "latest_evaluations": [
     {
       "prediction_date": "20261123",
@@ -182,6 +182,16 @@
       "predicted": "強空",
       "actual": "偏多",
       "return": 0.005189,
+      "exact_match": false,
+      "direction_hit": false,
+      "model": "proxy-trend-v1"
+    },
+    {
+      "prediction_date": "20261218",
+      "outcome_date": "20261221",
+      "predicted": "強空",
+      "actual": "強多",
+      "return": 0.029169,
       "exact_match": false,
       "direction_hit": false,
       "model": "proxy-trend-v1"
