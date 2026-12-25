@@ -188,5 +188,15 @@
     "exact_match": false,
     "direction_hit": false,
     "model": "proxy-trend-v1"
+  },
+  {
+    "prediction_date": "20261223",
+    "outcome_date": "20261224",
+    "predicted": "盤整",
+    "actual": "強多",
+    "return": 0.024893,
+    "exact_match": false,
+    "direction_hit": false,
+    "model": "proxy-trend-v1"
   }
 ]
